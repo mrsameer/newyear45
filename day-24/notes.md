@@ -1,0 +1,21 @@
+# Day 24 - Sun, Jan 24, 2027
+
+<!-- Copy this section for each problem. -->
+## Problem:
+
+- Link:
+- Difficulty:
+- Pattern:
+- Solved on:
+- Points:
+
+### My approach
+
+
+### Complexity
+
+- Time:
+- Space:
+
+### Mistakes and takeaways
+

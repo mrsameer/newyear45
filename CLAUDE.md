@@ -26,4 +26,5 @@ Workspace for takeUforward's 45-day DSA challenge: https://takeuforward.org/comm
 ## Git
 
 - This repo is public. Do not commit or push solutions to challenge problems until the challenge ends on February 14, 2027, unless the user confirms the rules allow sharing sooner.
+- Do not add Claude attribution to commits or pull requests: no `Co-Authored-By: Claude` and no "Generated with Claude Code" lines.
 - Never commit credentials, session cookies, one-time codes or voucher codes.
